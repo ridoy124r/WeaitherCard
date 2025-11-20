@@ -8,7 +8,7 @@ const RightWaithersec = () => {
   const [inputValue, setInputValue] = useState("");
   const [error, setError] = useState(null);
 
-  const API_KEY = import.meta.env.VITE_WEATHER_API_KEY || "";
+  const API_KEY = import.meta.env.VITE_WEATHER_API_KEY || "3f148f54aa41d0e2d061e03beeefe740";
 
   const getWeatherIcon = (description, size = 64) => {
     const desc = (description || "").toLowerCase();
